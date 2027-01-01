@@ -6,6 +6,11 @@
 
 vIAjar (un juego de palabras entre "Viajar" e "IA") es una aplicación web full-stack diseñada para generar, gestionar y exportar guías de viaje detalladas y visuales de forma completamente automática mediante Inteligencia Artificial.
 
+## 📚 Documentación
+- [Manual de usuario](Manual_Usuario_vIAjar.md) · [versión imprimible](Manual_Usuario.html)
+- [Funcionamiento completo (referencia)](docs/FUNCIONAMIENTO.md) · [Guía de desarrollo](docs/DESARROLLO.md)
+- [Estructura](STRUCTURE.md) · [Historial de cambios](CHANGELOG.md) · [AGENTS.md](AGENTS.md) (para asistentes de IA)
+
 ## 🧱 Arquitectura y Stack Tecnológico
 
 - **Backend:** Python + FastAPI
@@ -40,7 +45,7 @@ Este proyecto está preparado para desplegarse de manera automática usando la f
 
 Portainer descargará el repositorio, construirá las imágenes Docker locales (Frontend y Backend) e iniciará todos los contenedores (`db`, `redis`, `backend`, `worker`, `frontend`).
 
-Una vez terminado, podrás acceder a la aplicación web a través de la IP de tu Synology NAS en el puerto `7070`. (Ejemplo: `http://192.168.1.100:7070`). La documentación de la API estará en el puerto `7071` (`http://192.168.1.100:7071/docs`).
+Una vez terminado, podrás acceder a la aplicación web a través de la IP de tu Synology NAS en el puerto `7070`. (Ejemplo: `http://IP-DE-TU-NAS:7070`). La documentación de la API estará en el puerto `7071` (`http://IP-DE-TU-NAS:7071/docs`).
 
 ## ⚙️ Desarrollo Local
 
@@ -64,7 +69,7 @@ Una vez terminado, podrás acceder a la aplicación web a través de la IP de tu
 - Planificador de itinerarios Drag & Drop (Estilo Trello/Notion).
 - Generación automática de Puntos de Interés (POIs) combinando Tavily (Búsqueda web) y LLMs (Gemini, Groq) con sistema de fallback.
 - Visualización de rutas en mapa (Leaflet + OpenStreetMap).
-- Exportación en formato PDF estilo revista.
+- Exportación de los lugares en JSON, CSV y KML (el PDF estilo revista está previsto, no hecho).
 - En el móvil, deslizar hacia abajo desde arriba para actualizar la página.
 
 ---

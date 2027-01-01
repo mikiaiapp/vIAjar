@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual de Usuario - vIAjar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Outfit:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --ink: #1e293b;
+            --gold: #c9a96e;
+            --gold-dark: #a68b5a;
+            --paper: #ffffff;
+            --paper-dark: #f8fafc;
+            --border: #e2e8f0;
+            --slate: #64748b;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--ink);
+            background-color: var(--paper-dark);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 3rem auto;
+            background: white;
+            padding: 4rem;
+            border-radius: 24px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+            border: 1px solid var(--border);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 4rem;
+            border-bottom: 2px solid var(--paper-dark);
+            padding-bottom: 2rem;
+        }
+
+        h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 3rem;
+            color: var(--ink);
+            margin: 0;
+            letter-spacing: -0.02em;
+        }
+
+        .subtitle {
+            color: var(--gold-dark);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+        }
+
+        h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.8rem;
+            border-left: 4px solid var(--gold);
+            padding-left: 1rem;
+            margin-top: 3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        h3 {
+            font-size: 1.3rem;
+            color: var(--ink);
+            margin-top: 2rem;
+        }
+
+        p {
+            margin-bottom: 1.25rem;
+            color: var(--slate);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            margin: 2rem 0;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            border: 1px solid var(--border);
+        }
+
+        .tip {
+            background: rgba(201, 169, 110, 0.1);
+            border-left: 4px solid var(--gold);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+
+        .tip strong {
+            color: var(--gold-dark);
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        ul, ol {
+            margin-bottom: 1.5rem;
+            padding-left: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 0.75rem;
+            color: var(--slate);
+        }
+
+        code {
+            background: var(--paper-dark);
+            padding: 0.2rem 0.4rem;
+            border-radius: 4px;
+            font-family: monospace;
+            color: var(--ink);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 5rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border);
+            font-size: 0.85rem;
+            color: var(--slate);
+        }
+
+        @media print {
+            body { background: white; }
+            .container { 
+                box-shadow: none; 
+                border: none; 
+                margin: 0; 
+                padding: 0;
+                width: 100%;
+            }
+            .no-print { display: none; }
+        }
+
+        .print-btn {
+            position: fixed;
+            top: 2rem;
+            right: 2rem;
+            background: var(--ink);
+            color: white;
+            border: none;
+            padding: 1rem 1.5rem;
+            border-radius: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            transition: transform 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .print-btn:hover {
+            transform: translateY(-2px);
+            background: var(--gold-dark);
+        }
+
+        table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+        th, td { border: 1px solid var(--border); padding: 0.5rem 0.75rem; text-align: left; vertical-align: top; }
+        th { background: var(--paper-dark); }
+        blockquote.tip { border-left: 4px solid var(--gold); background: var(--paper-dark); margin: 1rem 0; padding: 0.6rem 1rem; }
+
+        table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+        th, td { border: 1px solid var(--border); padding: 0.5rem 0.75rem; text-align: left; vertical-align: top; }
+        th { background: var(--paper-dark); }
+        blockquote.tip { border-left: 4px solid var(--gold); background: var(--paper-dark); margin: 1rem 0; padding: 0.6rem 1rem; }
+    </style>
+</head>
+<body>
+
+    <button class="print-btn no-print" onclick="window.print()">
+        🖨️ Guardar como PDF
+    </button>
+
+    <div class="container">
+        <header>
+            <h1>vIAjar</h1>
+            <div class="subtitle">Manual de Usuario venero de 2027 — aplicación en desarrollo.</div>
+        </header>
+
+<p><strong>Versión enero de 2027 — aplicación en desarrollo.</strong> Cómo se usa hoy. Instalación: <a href="README.md"><code>README.md</code></a>. Funcionamiento por dentro: <a href="docs/FUNCIONAMIENTO.md"><code>docs/FUNCIONAMIENTO.md</code></a>.</p>
+<hr />
+<h2>1. Qué hace</h2>
+<p>vIAjar te ayuda a <strong>preparar un viaje</strong>: le das un destino y unas fechas y la IA te propone un montón de <strong>lugares que visitar</strong> (monumentos, pueblos, miradores, museos, parques naturales…) con su descripción, su posición en el mapa y una imagen. Después tú los <strong>organizas por días</strong>.</p>
+<blockquote class="tip">
+<p><strong>Consejo:</strong> Es una versión en desarrollo: hoy genera y organiza los lugares; la ruta completa día a día y la guía en PDF todavía no están.</p>
+</blockquote>
+<hr />
+<h2>2. Empezar</h2>
+<ol>
+<li><strong>Regístrate</strong> y entra.</li>
+<li>Ve a <strong>Perfil</strong> y guarda tus tres <strong>claves de IA</strong>: <strong>Tavily</strong> (búsqueda en la web), <strong>Groq</strong> y <strong>Gemini</strong> (Google AI Studio). Son obligatorias para generar viajes.</li>
+<li>Opcional: activa el <strong>doble factor</strong> escaneando el código QR con una app autenticadora.</li>
+</ol>
+<hr />
+<h2>3. Crear un viaje</h2>
+<ol>
+<li>En <strong>Mis viajes</strong> pulsa <strong>Nuevo viaje</strong>: título, destino y fechas de inicio y fin.</li>
+<li>Se abre la pantalla de <strong>progreso</strong>: verás el registro («Rastreo…», «Documentando puntos de interés…», «N lugares únicos consolidados»). Puede tardar unos minutos y, si Google limita el ritmo, espera y reintenta solo.</li>
+<li>Al terminar, el viaje pasa a <em>completado</em> y se crean los <strong>días</strong> entre tus fechas.</li>
+</ol>
+<hr />
+<h2>4. Organizar el viaje</h2>
+<p>En el detalle del viaje:
+*   <strong>Lugares pendientes:</strong> la lista de lo encontrado, con foto, descripción y enlace a su web.
+*   <strong>Arrastra</strong> un lugar a un día para asignarlo; dentro del día, <strong>sube o baja</strong> su orden.
+*   <strong>Descarta</strong> los que no te interesan (o devuélvelos a pendientes).
+*   <strong>Alojamiento:</strong> elige dónde duermes al inicio y al final de cada día.
+*   <strong>Mapa:</strong> pulsa el botón del mapa para ver los lugares en OpenStreetMap.
+*   <strong>Buscar un lugar a mano</strong> y <strong>añadirlo</strong>; <strong>importar</strong> una lista de lugares (se les añade una descripción breve con IA).</p>
+<hr />
+<h2>5. Exportar</h2>
+<p>Descarga los lugares del viaje en <strong>JSON</strong>, <strong>CSV</strong> o <strong>KML</strong> (para Google Earth o Google Maps).</p>
+<hr />
+<h2>6. Solución de problemas</h2>
+<ul>
+<li><strong>«Faltan claves de API en el perfil»:</strong> guarda las tres claves en <em>Perfil</em>.</li>
+<li><strong>El viaje queda en error y dice «Revisa tu clave de Tavily»:</strong> comprueba esa clave.</li>
+<li><strong>Va muy lento o dice «Límite de cuota alcanzado»:</strong> la cuota gratuita de Gemini se agota; la app espera y reintenta.</li>
+<li><strong>El viaje se queda «en marcha» mucho tiempo:</strong> puede haberse interrumpido; bórralo y crea otro.</li>
+<li><strong>El mapa no carga:</strong> necesita conexión a internet (usa Leaflet y OpenStreetMap).</li>
+</ul>
+
+        <footer>
+            Manual de vIAjar - © 2027
+        </footer>
+    </div>
+
+</body>
+</html>
